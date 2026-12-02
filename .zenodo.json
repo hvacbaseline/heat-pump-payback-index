@@ -1,0 +1,13 @@
+{
+  "title": "Heat Pump Payback Index 2026",
+  "upload_type": "dataset",
+  "description": "Years for an air-source heat pump to pay for itself, by U.S. state (incl. DC) and 50 large metro areas. Built from Census ACS 2024 heating-fuel shares, NOAA 1991-2020 climate-normal heating degree days, EIA residential electricity and natural gas prices (2024) and EIA heating oil and propane prices (2025-26 heating season). Incentives not included. Interactive version: https://hvacbaseline.com/research/heat-pump-payback-index/",
+  "creators": [{"name": "HVAC Baseline"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["heat pump", "payback", "home heating", "energy prices", "United States"],
+  "related_identifiers": [
+    {"identifier": "https://hvacbaseline.com/research/heat-pump-payback-index/", "relation": "isSupplementTo", "resource_type": "other"},
+    {"identifier": "https://hvacbaseline.com/methodology/", "relation": "isDocumentedBy", "resource_type": "other"}
+  ]
+}
