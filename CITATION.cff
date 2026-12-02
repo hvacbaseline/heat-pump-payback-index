@@ -9,6 +9,7 @@ authors:
 date-released: 2026-12-02
 version: "2026.12"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24752498"
 url: "https://hvacbaseline.com/research/heat-pump-payback-index/"
 repository-code: "https://github.com/hvacbaseline/heat-pump-payback-index"
 keywords:

@@ -1,5 +1,7 @@
 # Heat Pump Payback Index (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24752498.svg)](https://doi.org/10.5281/zenodo.24752498)
+
 How many years it takes an air-source heat pump to pay for itself, by U.S. state and by 50 large metro areas.
 
 Interactive map and full write-up: https://hvacbaseline.com/research/heat-pump-payback-index/
@@ -49,6 +51,6 @@ Method: https://hvacbaseline.com/methodology/
 ## License
 
 CC BY 4.0. You may reuse the data with attribution:
-"HVAC Baseline, Heat Pump Payback Index 2026, https://hvacbaseline.com/research/heat-pump-payback-index/"
+"HVAC Baseline, Heat Pump Payback Index 2026, https://hvacbaseline.com/research/heat-pump-payback-index/, doi:10.5281/zenodo.24752498"
 
 Contact: research@hvacbaseline.com
