@@ -1,0 +1,102 @@
+type,code_or_cbsa,name,state,rank,headline_payback_years,main_heating_fuel,annual_savings_usd,hdd,heat_pump_typical_usd,full_replacement_payback_years,high_efficiency_payback_years,gas_payback,oil_payback,propane_payback,electricity_payback
+state,ND,North Dakota,ND,1,6.5,electricity,1707,8763,11154,2.9,6.6,,4.3,20.4,6.5
+state,WV,West Virginia,WV,2,6.9,electricity,1415,4791,9801,3,7.4,,6.7,4.4,6.9
+state,MD,Maryland,MD,3,7.3,electricity,1498,4213,10974,3.1,7.8,,8.3,5.7,7.3
+state,DC,District of Columbia,DC,4,7.5,electricity,1575,4503,11739,3.1,7.9,,8,6.5,7.5
+state,OR,Oregon,OR,5,8.3,electricity,1329,4589,10991,3.6,8.8,,6.5,8.8,8.3
+state,VA,Virginia,VA,6,9.1,electricity,1153,3997,10482,3.9,9.7,30,7.2,5.2,9.1
+state,KY,Kentucky,KY,7,9.2,electricity,1091,4294,10036,4,9.8,,8.1,6.7,9.2
+state,WA,Washington,WA,8,9.9,electricity,1139,4900,11299,4.2,10.5,,5.3,6.8,9.9
+state,NC,North Carolina,NC,9,10.7,electricity,913,3162,9723,4.4,11.5,30,9.4,6.1,10.7
+state,AR,Arkansas,AR,10,10.8,electricity,850,3395,9187,4.5,11.6,30,6.1,9.2,10.8
+state,TN,Tennessee,TN,11,11.7,electricity,855,3387,9978,5.1,12.5,,6.8,6.1,11.7
+state,AL,Alabama,AL,12,12.5,electricity,755,2394,9426,5.2,13.5,30,10,7.6,12.5
+state,GA,Georgia,GA,13,12.9,electricity,768,2639,9890,5.3,13.9,30,10.2,8.4,12.9
+state,VT,Vermont,VT,14,13.2,oil,441,7307,10983,0,9.8,,13.2,5,3.8
+state,SC,South Carolina,SC,15,13.6,electricity,713,2413,9679,5.6,14.7,30,10.9,7.6,13.6
+state,MS,Mississippi,MS,16,15.8,electricity,594,2122,9412,6.6,17.2,30,10.2,9.9,15.8
+state,NH,New Hampshire,NH,17,17.3,oil,332,6554,11108,0,12,,17.3,6.4,3.9
+state,TX,Texas,TX,18,17.7,electricity,537,1704,9513,6.7,19.2,30,13.5,13.7,17.7
+state,AZ,Arizona,AZ,19,22.2,electricity,421,1330,9370,8.4,24.2,30,16.7,30,22.2
+state,LA,Louisiana,LA,20,23.9,electricity,384,1549,9167,9,25.9,30,12.3,12.8,23.9
+state,FL,Florida,FL,21,30,electricity,155,508,9508,23.2,30,30,30,21.7,30
+state,ME,Maine,ME,22,30,oil,94,7173,10998,0,17,,30,10.1,3.5
+state,MO,Missouri,MO,23,30,gas,140,4598,10106,0,29,30,6.7,10.7,8.6
+state,NV,Nevada,NV,24,30,gas,112,2934,9815,0,30,30,8.4,16.1,10.9
+state,OK,Oklahoma,OK,25,30,gas,49,3454,9478,0,30,30,6.1,10.2,11
+state,AK,Alaska,AK,26,,gas,-2915,10524,12638,,,,,,3.2
+state,CA,California,CA,27,,gas,-259,1969,10987,,,,30,,8.3
+state,CO,Colorado,CO,28,,gas,-492,6338,10869,,,,5.1,10.8,6.2
+state,CT,Connecticut,CT,29,,gas,-1006,5687,11077,,,,30,8.8,3.6
+state,DE,Delaware,DE,30,,gas,-109,3769,10204,,,,6.5,5.5,8.1
+state,ID,Idaho,ID,31,,gas,-312,5895,10368,,,,4.2,6.3,8.1
+state,IL,Illinois,IL,32,,gas,-458,5808,11646,,,,8.5,29,6.6
+state,IN,Indiana,IN,33,,gas,-422,5363,10409,,,,7.2,8.2,6.8
+state,IA,Iowa,IA,34,,gas,-395,6428,10237,,,,7,30,6.4
+state,KS,Kansas,KS,35,,gas,-125,4755,9928,,,,7,16.5,7.5
+state,MA,Massachusetts,MA,36,,gas,-811,6016,11236,,,,30,19.7,3.4
+state,MI,Michigan,MI,37,,gas,-867,6468,10477,,,,14.7,29.3,4.5
+state,MN,Minnesota,MN,38,,gas,-785,7857,11686,,,,6.7,30,5.5
+state,MT,Montana,MT,39,,gas,-628,7483,10817,,,,4,9.9,6.4
+state,NE,Nebraska,NE,40,,gas,-182,5982,10255,,,,7.4,17.2,7.9
+state,NJ,New Jersey,NJ,41,,gas,-453,4998,11495,,,,7.5,5.5,6.1
+state,NM,New Mexico,NM,42,,gas,-342,4767,9821,,,,5.5,10.6,7.4
+state,NY,New York,NY,43,,gas,-671,5482,11507,,,,12.1,8.1,4.5
+state,OH,Ohio,OH,44,,gas,-259,5436,10309,,,,6.9,8.2,6.2
+state,PA,Pennsylvania,PA,45,,gas,-363,5235,10817,,,,8.8,7.5,6
+state,RI,Rhode Island,RI,46,,gas,-671,5562,10793,,,,30,10.9,3.5
+state,SD,South Dakota,SD,47,,gas,-526,7253,10756,,,,5.3,16.5,6.4
+state,UT,Utah,UT,48,,gas,-42,5454,10467,,30,,4.7,7.6,8.2
+state,WI,Wisconsin,WI,49,,gas,-840,7024,10685,,,,11,30,4.9
+state,WY,Wyoming,WY,50,,gas,-238,7190,10573,,,,3.9,7.6,6.5
+state,HI,Hawaii,HI,51,,electricity,,0,10409,,,,,,
+metro,38900,"Portland, OR-WA",OR,1,7.9,electricity,1395,4405,11064,3.4,8.5,,7.3,10.2,7.9
+metro,40060,"Richmond, VA",VA,2,9.4,electricity,1076,3761,10154,4.1,10.1,30,7.3,5.3,9.4
+metro,42660,"Seattle, WA",WA,3,9.6,electricity,1186,4638,11412,4.1,10.2,,5.9,7.8,9.6
+metro,47260,"Virginia Beach, VA-NC",VA,4,10.4,electricity,942,3281,9815,4.4,11.2,30,7.7,5.6,10.4
+metro,13820,"Birmingham, AL",AL,5,10.6,electricity,890,2572,9448,4.4,11.5,30,10.2,7.6,10.6
+metro,39580,"Raleigh, NC",NC,6,10.7,electricity,914,3080,9787,4.4,11.5,30,9.9,6.3,10.7
+metro,16740,"Charlotte, NC-SC",NC,7,10.8,electricity,911,3104,9807,4.4,11.6,30,9.7,6.2,10.8
+metro,34980,"Nashville, TN",TN,8,11.3,electricity,869,3383,9789,4.7,12.1,,6.5,5.9,11.3
+metro,32820,"Memphis, TN-MS-AR",TN,9,13.1,electricity,737,2943,9668,5.5,14.1,,7.2,6.6,13.1
+metro,19100,"Dallas-Fort Worth, TX",TX,10,14.5,electricity,684,2194,9951,5.5,15.7,30,11.1,11.3,14.5
+metro,12420,"Austin, TX",TX,11,21.7,electricity,428,1639,9278,8.1,23.6,30,12,12.2,21.7
+metro,26420,"Houston, TX",TX,12,24.2,electricity,404,1270,9747,9.2,26.3,30,18.4,18.6,24.2
+metro,41700,"San Antonio, TX",TX,13,26.5,electricity,348,1335,9199,10,28.8,30,14.5,14.7,26.5
+metro,12060,"Atlanta, GA",GA,14,30,gas,120,2850,10098,0,30,30,9.7,8,12.1
+metro,27260,"Jacksonville, FL",FL,15,30,electricity,281,967,9409,12.6,30,30,24.2,11.2,30
+metro,28140,"Kansas City, MO-KS",MO,16,30,gas,145,4831,10011,0,27.3,30,6.3,10.1,8.3
+metro,29820,"Las Vegas, NV",NV,17,30,gas,84,1992,9808,0,30,30,12.2,22.8,15.4
+metro,31140,"Louisville, KY-IN",KY,18,30,gas,30,4133,10081,0,30,30,8,6.7,10.1
+metro,36420,"Oklahoma City, OK",OK,19,30,gas,53,3493,9563,0,30,30,6.1,10.1,11.1
+metro,36740,"Orlando, FL",FL,20,30,electricity,160,517,9212,22,30,30,30,20.8,30
+metro,38060,"Phoenix, AZ",AZ,21,30,electricity,298,932,9408,11.8,30,30,23.7,30,30
+metro,41180,"St. Louis, MO-IL",MO,22,30,gas,159,4475,10519,0,28.6,30,7,11,9.5
+metro,45300,"Tampa, FL",FL,23,30,electricity,184,553,9125,18.9,30,30,30,19.8,30
+metro,12580,"Baltimore, MD",MD,24,,gas,-109,4155,10762,,,,8,5.5,7.5
+metro,14460,"Boston, MA-NH",MA,25,,gas,-798,5962,11355,,,,30,19.6,3.4
+metro,16980,"Chicago, IL-IN",IL,26,,gas,-421,5918,11974,,,,8,24.1,7
+metro,17140,"Cincinnati, OH-KY-IN",OH,27,,gas,-210,4901,9981,,,,7.1,8.3,6.5
+metro,17410,"Cleveland, OH",OH,28,,gas,-295,5781,10317,,,,6.6,7.9,5.9
+metro,18140,"Columbus, OH",OH,29,,gas,-248,5316,10035,,,,6.7,7.9,6.1
+metro,19740,"Denver, CO",CO,30,,gas,-455,5951,11257,,,,5.6,11.8,6.6
+metro,19820,"Detroit, MI",MI,31,,gas,-884,6405,10806,,,,16.4,30,4.6
+metro,23420,"Fresno, CA",CA,32,,gas,-371,2210,10587,,,,,,6.6
+metro,24340,"Grand Rapids, MI",MI,33,,gas,-870,6379,10258,,,,15.1,30,4.4
+metro,25540,"Hartford, CT",CT,34,,gas,-999,5661,11061,,,,30,8.8,3.6
+metro,26900,"Indianapolis, IN",IN,35,,gas,-355,5198,10027,,,,6.6,7.4,7.1
+metro,31080,"Los Angeles, CA",CA,36,,gas,-138,1325,11078,,,,30,30,13.1
+metro,33340,"Milwaukee, WI",WI,37,,gas,-919,6590,10348,,,,15.4,,4.4
+metro,33460,"Minneapolis-St. Paul, MN-WI",MN,38,,gas,-818,7639,11976,,,,7.6,30,5.5
+metro,35620,"New York, NY-NJ",NY,39,,gas,-767,5010,11878,,,,20.7,11.8,4.4
+metro,37980,"Philadelphia, PA-NJ-DE-MD",PA,40,,gas,-268,4859,10336,,,,7.9,6.9,6.4
+metro,38300,"Pittsburgh, PA",PA,41,,gas,-413,5480,10911,,,,8.9,7.5,5.7
+metro,39300,"Providence, RI-MA",RI,42,,gas,-656,5665,10786,,,,30,10.1,3.5
+metro,40140,"Riverside, CA",CA,43,,gas,-220,1533,10361,,,,30,,9.5
+metro,40900,"Sacramento, CA",CA,44,,gas,-470,3157,10726,,,,30,,5.2
+metro,41620,"Salt Lake City, UT",UT,45,,gas,-47,5161,10535,,30,,5,8.1,8.4
+metro,41740,"San Diego, CA",CA,46,,gas,-318,2329,11208,,,,30,,7.2
+metro,41860,"San Francisco, CA",CA,47,,gas,-370,2625,11366,,,,30,,6.5
+metro,41940,"San Jose, CA",CA,48,,gas,-297,2200,11185,,,,30,,7.6
+metro,47900,"Washington, DC-VA-MD-WV",DC,49,,gas,-63,4291,11239,,30,,7.4,6.1,8
+metro,33100,"Miami, FL",FL,50,,electricity,,164,9637,,,,,,

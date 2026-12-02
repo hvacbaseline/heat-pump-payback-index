@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Heat Pump Payback Index 2026"
+type: dataset
+authors:
+  - name: "HVAC Baseline"
+    email: research@hvacbaseline.com
+    website: "https://hvacbaseline.com"
+date-released: 2026-12-02
+version: "2026.12"
+license: CC-BY-4.0
+url: "https://hvacbaseline.com/research/heat-pump-payback-index/"
+repository-code: "https://github.com/hvacbaseline/heat-pump-payback-index"
+keywords:
+  - heat pump
+  - payback
+  - home heating
+  - energy prices
+  - United States
